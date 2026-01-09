@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/backBtn"
+        android:text="Назад"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:id="@+id/nameField" android:hint="ФИО" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/phoneField" android:hint="Телефон" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/vinField" android:hint="VIN" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/markField" android:hint="Марка" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/modelField" android:hint="Модель" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/gosField" android:hint="Госномер" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/addBtn" android:text="Добавить" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <!-- ПОИСК -->
+    <EditText
+        android:id="@+id/searchField"
+        android:hint="Поиск по ФИО..."
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewClients"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

@@ -1,0 +1,101 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/backBtn"
+            android:text="Назад"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+        <!-- Поля для клиента и авто -->
+        <EditText
+            android:id="@+id/clientField"
+            android:hint="ФИО клиента"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/phoneField"
+            android:hint="Телефон"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/vinField"
+            android:hint="VIN-код"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/markField"
+            android:hint="Марка автомобиля"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/modelField"
+            android:hint="Модель автомобиля"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/gosField"
+            android:hint="Гос. номер"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Дата и время записи -->
+        <EditText
+            android:id="@+id/dateField"
+            android:hint="Дата записи (YYYY-MM-DD)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/timeField"
+            android:hint="Время записи (HH:MM)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Услуги и запчасти -->
+        <EditText
+            android:id="@+id/serviceField"
+            android:hint="Услуги (через запятую)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/partsField"
+            android:hint="Запчасти (через запятую)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/priceField"
+            android:hint="Итоговая цена"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/addBtn"
+            android:text="Добавить запись"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <!-- ПОИСК -->
+        <EditText
+            android:id="@+id/searchField"
+            android:hint="Поиск по ФИО клиента..."
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Список существующих записей -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewRecords"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>

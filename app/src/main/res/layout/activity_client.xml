@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:id="@+id/exitBtn"
+        android:text="ВЫХОД"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#FF0000"
+        android:textColor="#FFFFFF"/>
+    <Button
+        android:id="@+id/uslugiBtn"
+        android:text="Услуги"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/zapchastiBtn"
+        android:text="Запчасти"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/zapisBtn"
+        android:text="Записаться на ТО"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+     <ListView
+           android:id="@+id/listView"
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"/>
+
+</LinearLayout>

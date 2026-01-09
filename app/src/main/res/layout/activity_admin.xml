@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:id="@+id/clientsBtn" android:text="Клиенты" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/servicesBtn" android:text="Услуги" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/partsBtn" android:text="Запчасти" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/staffBtn" android:text="Сотрудники" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/recordsBtn" android:text="Записи" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/reportsBtn" android:text="Отчеты" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <!-- Кнопка ВЫХОД -->
+        <Button
+            android:id="@+id/exitBtn"
+            android:text="ВЫХОД"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#FF0000"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</ScrollView>

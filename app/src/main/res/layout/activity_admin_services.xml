@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/backBtn"
+        android:text="Назад"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText android:id="@+id/nameField" android:hint="Название услуги" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/priceField" android:hint="Цена" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/addBtn" android:text="Добавить" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <!-- ПОИСК -->
+    <EditText
+        android:id="@+id/searchField"
+        android:hint="Поиск по названию..."
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/recyclerViewServices" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>
