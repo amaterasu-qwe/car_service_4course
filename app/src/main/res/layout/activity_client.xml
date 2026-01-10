@@ -160,7 +160,6 @@
                     android:background="?attr/selectableItemBackground">
 
                     <LinearLayout
-
                         android:layout_width="56dp"
                         android:layout_height="56dp"
                         android:background="@drawable/gradient_orange"
@@ -270,23 +269,6 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Список записей -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Мои записи"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="@color/white"
-                android:layout_marginBottom="12dp"/>
-
-            <ListView
-                android:id="@+id/listView"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:divider="@android:color/transparent"
-                android:dividerHeight="8dp"/>
-
             <!-- Кнопка выхода -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/exitBtn"
@@ -303,6 +285,22 @@
                 app:iconTint="@color/white"
                 android:layout_marginTop="16dp"
                 android:layout_marginBottom="16dp"/>
+
+            <!-- Список записей -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <ListView
+                android:id="@+id/listView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@android:color/transparent"
+                android:dividerHeight="8dp"/>
 
         </LinearLayout>
     </ScrollView>

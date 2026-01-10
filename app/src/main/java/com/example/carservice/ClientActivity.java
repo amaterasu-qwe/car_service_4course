@@ -49,7 +49,7 @@ public class ClientActivity extends AppCompatActivity {
         c.close();
 
         listView.setAdapter(
-                new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, items)
+                new ArrayAdapter<>(this, R.layout.list_item, items)
         );
     }
 
@@ -66,7 +66,7 @@ public class ClientActivity extends AppCompatActivity {
         c.close();
 
         listView.setAdapter(
-                new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, items)
+                new ArrayAdapter<>(this, R.layout.list_item, items)
         );
     }
 }
