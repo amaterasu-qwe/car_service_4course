@@ -35,7 +35,7 @@
             <!--  Карточка 3: Запчасти  -->
             <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#F59E0B" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
                 <LinearLayout android:id="@+id/partsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
-                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#F59E0B" android:gravity="center" android:layout_marginEnd="16dp">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/gradient_orange" android:gravity="center" android:layout_marginEnd="16dp">
                         <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_package" android:tint="@color/white"/>
                     </LinearLayout>
                     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Запчасти" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
@@ -45,7 +45,7 @@
             <!--  Карточка 4: Сотрудники  -->
             <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#10B981" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
                 <LinearLayout android:id="@+id/staffBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
-                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#10B981" android:gravity="center" android:layout_marginEnd="16dp">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/gradient_green" android:gravity="center" android:layout_marginEnd="16dp">
                         <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_badge" android:tint="@color/white"/>
                     </LinearLayout>
                     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Сотрудники" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
@@ -55,7 +55,7 @@
             <!--  Карточка 5: Записи  -->
             <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#EC4899" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
                 <LinearLayout android:id="@+id/recordsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
-                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#EC4899" android:gravity="center" android:layout_marginEnd="16dp">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/gradient_pink" android:gravity="center" android:layout_marginEnd="16dp">
                         <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_calendar" android:tint="@color/white"/>
                     </LinearLayout>
                     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Записи" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
@@ -65,7 +65,7 @@
             <!--  Карточка 6: Отчеты  -->
             <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#8B5CF6" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
                 <LinearLayout android:id="@+id/reportsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
-                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#8B5CF6" android:gravity="center" android:layout_marginEnd="16dp">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/gradient_purple" android:gravity="center" android:layout_marginEnd="16dp">
                         <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_chart" android:tint="@color/white"/>
                     </LinearLayout>
                     <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Отчеты" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
