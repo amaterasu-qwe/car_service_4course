@@ -2,18 +2,19 @@ package com.example.carservice;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
+import android.widget.LinearLayout;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
+import com.google.android.material.button.MaterialButton;
 
 public class AdminActivity extends AppCompatActivity {
 
-    private Button clientsBtn, servicesBtn, partsBtn, staffBtn, recordsBtn, reportsBtn;
+    private LinearLayout clientsBtn, servicesBtn, partsBtn, staffBtn, recordsBtn, reportsBtn;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_admin);
+        setContentView(R.layout.activity_admin); // убедись, что XML называется правильно
 
         clientsBtn = findViewById(R.id.clientsBtn);
         servicesBtn = findViewById(R.id.servicesBtn);
@@ -29,11 +30,8 @@ public class AdminActivity extends AppCompatActivity {
         recordsBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminRecordsActivity.class)));
         reportsBtn.setOnClickListener(v -> showReportsDialog());
 
-        Button exitBtn = findViewById(R.id.exitBtn);
-        exitBtn.setOnClickListener(v -> {
-            // Закрываем AdminActivity и возвращаемся в MainActivity
-            finish();
-        });
+        MaterialButton exitBtn = findViewById(R.id.exitBtn);
+        exitBtn.setOnClickListener(v -> finish());
     }
 
     private void showReportsDialog() {
@@ -48,7 +46,6 @@ public class AdminActivity extends AppCompatActivity {
         new AlertDialog.Builder(this)
                 .setTitle("Выберите отчет")
                 .setItems(reports, (dialog, which) -> {
-                    // Передаем тип отчета в Activity генерации отчета
                     Intent intent = new Intent(this, AdminReportActivity.class);
                     intent.putExtra("reportType", reports[which]);
                     startActivity(intent);

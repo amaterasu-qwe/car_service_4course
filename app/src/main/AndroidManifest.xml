@@ -29,7 +29,6 @@
         <activity android:name=".AdminPartsActivity" />
         <activity android:name=".AdminRecordsActivity" />
         <activity android:name=".AdminServicesActivity" />
-        <activity android:name=".AdminRecordsActivity" />
     </application>
 
 </manifest>

@@ -1,27 +1,79 @@
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-    <LinearLayout
-        android:orientation="vertical"
-        android:padding="16dp"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content">
-
-        <Button android:id="@+id/clientsBtn" android:text="Клиенты" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-        <Button android:id="@+id/servicesBtn" android:text="Услуги" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-        <Button android:id="@+id/partsBtn" android:text="Запчасти" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-        <Button android:id="@+id/staffBtn" android:text="Сотрудники" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-        <Button android:id="@+id/recordsBtn" android:text="Записи" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-        <Button android:id="@+id/reportsBtn" android:text="Отчеты" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-
-        <!-- Кнопка ВЫХОД -->
-        <Button
-            android:id="@+id/exitBtn"
-            android:text="ВЫХОД"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:backgroundTint="#FF0000"
-            android:textColor="#FFFFFF"/>
-    </LinearLayout>
-</ScrollView>
+    <!--  activity_admin_menu.xml  -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/gradient_background">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <!--  Заголовок  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="24dp" android:layout_marginTop="8dp">
+                <LinearLayout android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/icon_background" android:gravity="center" android:layout_marginEnd="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_car" android:tint="@color/white"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AutoElite Pro" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Панель управления" android:textSize="14sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+            </LinearLayout>
+            <!--  Карточка 1: Клиенты  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#3B82F6" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/clientsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/icon_background" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_people" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Клиенты" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#3B82F6"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Карточка 2: Услуги  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#A855F7" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/servicesBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/button_accent_gradient" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_wrench" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Услуги" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#A855F7"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Карточка 3: Запчасти  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#F59E0B" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/partsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#F59E0B" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_package" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Запчасти" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#F59E0B"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Карточка 4: Сотрудники  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#10B981" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/staffBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#10B981" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_badge" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Сотрудники" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#10B981"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Карточка 5: Записи  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#EC4899" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/recordsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#EC4899" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_calendar" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Записи" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#EC4899"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Карточка 6: Отчеты  -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="20dp" app:cardElevation="8dp" app:cardBackgroundColor="@color/card_background" app:strokeColor="#8B5CF6" app:strokeWidth="1dp" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/reportsBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical" android:background="?attr/selectableItemBackground">
+                    <LinearLayout android:layout_width="56dp" android:layout_height="56dp" android:background="#8B5CF6" android:gravity="center" android:layout_marginEnd="16dp">
+                        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_chart" android:tint="@color/white"/>
+                    </LinearLayout>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Отчеты" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_arrow_forward" android:tint="#8B5CF6"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <!--  Кнопка выхода  -->
+            <com.google.android.material.button.MaterialButton android:id="@+id/exitBtn" android:layout_width="match_parent" android:layout_height="64dp" android:text="Выход" android:textSize="18sp" android:textStyle="bold" android:textAllCaps="false" app:cornerRadius="16dp" android:backgroundTint="#EF4444" android:textColor="@color/white" app:icon="@drawable/ic_logout" app:iconGravity="textStart" app:iconPadding="12dp" app:iconTint="@color/white" android:layout_marginTop="8dp" android:layout_marginBottom="16dp" android:elevation="8dp"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
