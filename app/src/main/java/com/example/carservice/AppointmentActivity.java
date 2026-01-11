@@ -74,7 +74,7 @@ public class AppointmentActivity extends AppCompatActivity {
         c.close();
 
         lv.setAdapter(new ArrayAdapter<>(
-                this, android.R.layout.simple_list_item_multiple_choice, items));
+                this, R.layout.list_item_white, items));
     }
 
     private void updateTotalPrice() {

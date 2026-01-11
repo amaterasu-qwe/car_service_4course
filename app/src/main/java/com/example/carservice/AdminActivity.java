@@ -21,34 +21,16 @@ public class AdminActivity extends AppCompatActivity {
         partsBtn = findViewById(R.id.partsBtn);
         staffBtn = findViewById(R.id.staffBtn);
         recordsBtn = findViewById(R.id.recordsBtn);
-        reportsBtn = findViewById(R.id.reportsBtn);
 
         clientsBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminClientsActivity.class)));
         servicesBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminServicesActivity.class)));
         partsBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminPartsActivity.class)));
         staffBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminStaffActivity.class)));
         recordsBtn.setOnClickListener(v -> startActivity(new Intent(this, AdminRecordsActivity.class)));
-        reportsBtn.setOnClickListener(v -> showReportsDialog());
 
         MaterialButton exitBtn = findViewById(R.id.exitBtn);
         exitBtn.setOnClickListener(v -> finish());
     }
 
-    private void showReportsDialog() {
-        String[] reports = {
-                "Доходы и расходы",
-                "Сотрудники",
-                "Клиенты",
-                "Запчасти",
-                "Низкий запас запчастей"
-        };
 
-        new AlertDialog.Builder(this)
-                .setTitle("Выберите отчет")
-                .setItems(reports, (dialog, which) -> {
-                    Intent intent = new Intent(this, AdminReportActivity.class);
-                    intent.putExtra("reportType", reports[which]);
-                    startActivity(intent);
-                }).show();
-    }
 }
